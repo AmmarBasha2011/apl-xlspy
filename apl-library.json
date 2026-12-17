@@ -1,0 +1,20 @@
+{
+  "name": "xlspy",
+  "package": "xlspy",
+  "version": "1.0.0",
+  "title": "مكتبة xlspy للغة APL",
+  "description": "مكتبة xlspy للغة APL. كلمات عربية للغة APL تلف حزمة xlspy.",
+  "entry": "xlspy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xlspy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xlspy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xlspy"
+}
