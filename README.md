@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة xlspy للغة APL
 
 مكتبة xlspy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xlspy`.
